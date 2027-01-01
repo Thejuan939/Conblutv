@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Marco de TV -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,38 h48 a4,4 0 0 1 4,4 v24 a4,4 0 0 1 -4,4 h-48 a4,4 0 0 1 -4,-4 v-24 a4,4 0 0 1 4,-4 z M30,42 v24 h48 v-24 z" />
+    <!-- Base de la TV -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,70 h12 v3 h8 v3 h-28 v-3 h8 z" />
+</vector>
